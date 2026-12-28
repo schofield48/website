@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harshal Sankhe — Founder, hygrid Ltd</title>
+<meta name="description" content="Harshal Sankhe: mechanical engineer, founder of hygrid Ltd, renewable energy. Twenty years. One relentless question: how do communities own their energy, and trust where it comes from?">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/hs_mark_icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://harshalsankhe.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Harshal Sankhe">
+<meta property="og:url" content="https://harshalsankhe.com/">
+<meta property="og:title" content="Harshal Sankhe — Founder, hygrid Ltd">
+<meta property="og:description" content="Harshal Sankhe: mechanical engineer, founder of hygrid Ltd, renewable energy. Twenty years. One relentless question: how do communities own their energy, and trust where it comes from?">
+<meta property="og:image" content="https://harshalsankhe.com/assets/harshal_sankhe_hydrogen_conference_2022.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --pink: #E50046;
+    --dark: #0a0a0a;
+    --mid: #111111;
+    --soft: #1a1a1a;
+    --text: #e8e4df;
+    --muted: #8a8580;
+    --line: #2a2a2a;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--dark); color: var(--text); font-family: 'DM Sans', sans-serif; font-weight: 300; overflow-x: hidden; }
+
+  /* NAV */
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1.4rem 3rem; background: rgba(10,10,10,0.9); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(229,0,70,0.1); }
+  .nav-name { font-family: 'Space Mono', monospace; font-size: 0.7rem; letter-spacing: 0.2em; color: var(--muted); text-transform: uppercase; }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a { font-family: 'Space Mono', monospace; font-size: 0.62rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); text-decoration: none; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--pink); }
+
+  /* HERO */
+  #hero { min-height: 100vh; display: grid; grid-template-columns: 55% 45%; position: relative; overflow: hidden; }
+  .hero-left { padding: 10rem 4rem 5rem 5rem; display: flex; flex-direction: column; justify-content: center; }
+  .hero-eyebrow { font-family: 'Space Mono', monospace; font-size: 0.62rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--pink); margin-bottom: 2rem; }
+  .hero-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(3.2rem, 5.5vw, 5.5rem); font-weight: 300; line-height: 1.05; color: var(--text); margin-bottom: 0.4rem; }
+  .hero-headline em { font-style: italic; color: var(--pink); }
+  .hero-sub { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.2rem, 2vw, 1.8rem); font-weight: 300; font-style: italic; color: var(--muted); margin-bottom: 3rem; line-height: 1.5; }
+  .hero-story { font-size: 0.92rem; line-height: 1.9; color: #b0aca7; max-width: 500px; margin-bottom: 2.5rem; }
+  .hero-story strong { color: var(--text); font-weight: 500; }
+  .hero-badges { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center; }
+  .badge { font-family: 'Space Mono', monospace; font-size: 0.58rem; letter-spacing: 0.13em; text-transform: uppercase; padding: 0.5rem 1rem; border: 1px solid var(--line); color: var(--muted); }
+  .badge-seed { background: var(--pink); color: white; border-color: var(--pink); font-weight: 700; }
+
+  .hero-right { position: relative; overflow: hidden; }
+  .hero-right::before { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, var(--dark) 0%, transparent 25%); z-index: 1; pointer-events: none; }
+  .hero-right::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 30%; background: linear-gradient(to top, var(--dark), transparent); z-index: 1; pointer-events: none; }
+  .hero-right img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; display: block; }
+
+  /* DIVIDER */
+  .section-divider { height: 1px; background: linear-gradient(to right, transparent, var(--pink), transparent); opacity: 0.3; }
+
+  /* ORIGIN */
+  #origin { padding: 7rem 5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+  .origin-image-wrap { position: relative; }
+  .origin-image-wrap img { width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: center 20%; display: block; }
+  .origin-image-caption { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(10,10,10,0.95), transparent); padding: 2.5rem 1.5rem 1.2rem; font-family: 'Space Mono', monospace; font-size: 0.58rem; letter-spacing: 0.12em; color: var(--muted); text-transform: uppercase; }
+
+  /* SHARED */
+  .section-label { font-family: 'Space Mono', monospace; font-size: 0.58rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--pink); margin-bottom: 1.5rem; }
+  .pink-line { width: 3rem; height: 2px; background: var(--pink); margin-bottom: 2rem; }
+  .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 3vw, 3rem); font-weight: 300; line-height: 1.2; margin-bottom: 2rem; color: var(--text); }
+  .section-title em { font-style: italic; color: var(--pink); }
+  .body-text { font-size: 0.92rem; line-height: 1.9; color: #b0aca7; margin-bottom: 1.4rem; }
+  .body-text strong { color: var(--text); font-weight: 500; }
+
+  /* JOURNEY */
+  #journey { padding: 7rem 5rem; background: var(--mid); }
+  .journey-header { text-align: center; margin-bottom: 5rem; }
+  .timeline { position: relative; max-width: 880px; margin: 0 auto; }
+  .timeline::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: var(--line); transform: translateX(-50%); }
+  .timeline-item { display: grid; grid-template-columns: 1fr 3rem 1fr; margin-bottom: 4rem; }
+  .timeline-item:nth-child(odd) .tl-content { grid-column: 1; text-align: right; padding-right: 2.5rem; }
+  .timeline-item:nth-child(odd) .tl-dot    { grid-column: 2; }
+  .timeline-item:nth-child(odd) .tl-empty  { grid-column: 3; }
+  .timeline-item:nth-child(even) .tl-empty   { grid-column: 1; }
+  .timeline-item:nth-child(even) .tl-dot     { grid-column: 2; }
+  .timeline-item:nth-child(even) .tl-content { grid-column: 3; text-align: left; padding-left: 2.5rem; }
+  .tl-dot { display: flex; align-items: flex-start; justify-content: center; padding-top: 0.4rem; }
+  .tl-dot-inner { width: 10px; height: 10px; border-radius: 50%; background: var(--line); border: 2px solid var(--muted); flex-shrink: 0; }
+  .tl-dot-inner.active { background: var(--pink); border-color: var(--pink); box-shadow: 0 0 12px rgba(229,0,70,0.5); }
+  .tl-year { font-family: 'Space Mono', monospace; font-size: 0.62rem; letter-spacing: 0.15em; color: var(--pink); margin-bottom: 0.5rem; }
+  .tl-title { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; font-weight: 400; color: var(--text); margin-bottom: 0.7rem; line-height: 1.3; }
+  .tl-body { font-size: 0.83rem; line-height: 1.85; color: #888480; }
+  .tl-body strong { color: #c0bcb7; font-weight: 500; }
+
+  /* IECT */
+  #iect { padding: 7rem 5rem; }
+  .iect-photo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin: 3rem 0; }
+  .iect-photo-cell { position: relative; overflow: hidden; background: var(--soft); aspect-ratio: 3/4; }
+  .iect-photo-cell img { width: 100%; height: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: center center; display: block; transition: transform 0.6s ease; }
+  .iect-photo-cell:hover img { transform: scale(1.04); }
+  .photo-label { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(10,10,10,0.96), transparent); padding: 2.5rem 1.2rem 1rem; font-family: 'Space Mono', monospace; font-size: 0.52rem; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; line-height: 1.5; }
+  .iect-quote { border-left: 3px solid var(--pink); padding: 1.5rem 2rem; margin: 2.5rem 0; background: rgba(229,0,70,0.04); }
+  .iect-quote p { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; font-style: italic; font-weight: 300; color: var(--text); line-height: 1.5; }
+  .iect-quote cite { display: block; margin-top: 0.7rem; font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.15em; color: var(--muted); font-style: normal; text-transform: uppercase; }
+
+  /* HYGRID */
+  #hygrid-section { padding: 7rem 5rem; background: var(--mid); }
+  .hygrid-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+  .specs-table { width: 100%; border-collapse: collapse; margin-top: 2rem; }
+  .specs-table tr { border-bottom: 1px solid var(--line); }
+  .specs-table td { padding: 0.85rem 0; font-size: 0.83rem; }
+  .specs-table td:first-child { font-family: 'Space Mono', monospace; font-size: 0.6rem; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; width: 45%; }
+  .specs-table td:last-child { color: var(--text); }
+  .hygrid-vision-card { background: rgba(229,0,70,0.05); border: 1px solid rgba(229,0,70,0.15); padding: 2rem; margin-top: 2rem; }
+  .hygrid-vision-card h4 { font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--pink); margin-bottom: 1rem; }
+  .hygrid-vision-card p { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 300; font-style: italic; line-height: 1.65; color: var(--text); }
+
+  /* YOUTUBE */
+  #youtube-section { padding: 7rem 5rem; }
+  .yt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
+  .yt-card { background: var(--soft); border: 1px solid var(--line); overflow: hidden; }
+  .yt-embed { width: 100%; aspect-ratio: 16/9; border: none; display: block; }
+  .yt-card-label { padding: 1.2rem 1.5rem; border-top: 1px solid var(--line); }
+  .yt-card-label h4 { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 400; color: var(--text); margin-bottom: 0.3rem; }
+  .yt-card-label p { font-family: 'Space Mono', monospace; font-size: 0.55rem; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; }
+  .yt-channel-link { display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 2rem; font-family: 'Space Mono', monospace; font-size: 0.62rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--pink); text-decoration: none; border-bottom: 1px solid rgba(229,0,70,0.3); padding-bottom: 0.2rem; transition: border-color 0.2s; }
+  .yt-channel-link:hover { border-color: var(--pink); }
+
+  /* VISION */
+  #vision { padding: 7rem 5rem; background: var(--mid); text-align: center; }
+  .vision-statement { max-width: 780px; margin: 0 auto; }
+  .vision-quote { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 3.5vw, 3.2rem); font-weight: 300; font-style: italic; line-height: 1.35; color: var(--text); margin-bottom: 2rem; }
+  .vision-quote em { color: var(--pink); font-style: normal; }
+  .vision-sub { font-size: 0.9rem; line-height: 1.85; color: var(--muted); max-width: 580px; margin: 0 auto 2.5rem; }
+  .vision-tagline { font-family: 'Space Mono', monospace; font-size: 0.65rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--pink); }
+
+  /* FOOTER */
+  footer { padding: 2.5rem 5rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; }
+  .footer-left { font-family: 'Space Mono', monospace; font-size: 0.58rem; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; }
+  .footer-right { font-family: 'Space Mono', monospace; font-size: 0.58rem; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; }
+  .footer-right a { color: var(--pink); text-decoration: none; }
+
+  @keyframes fadeUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+  .fade-up { opacity:0; animation: fadeUp 0.8s ease forwards; }
+  .d1 { animation-delay:0.1s; } .d2 { animation-delay:0.25s; } .d3 { animation-delay:0.4s; } .d4 { animation-delay:0.55s; }
+
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    #hero { grid-template-columns: 1fr; }
+    .hero-right { height: 50vh; }
+    .hero-left { padding: 8rem 1.5rem 3rem; }
+    #origin { grid-template-columns: 1fr; padding: 4rem 1.5rem; gap: 3rem; }
+    #journey { padding: 4rem 1.5rem; }
+    .timeline::before { left: 1.2rem; }
+    .timeline-item { grid-template-columns: 2.5rem 1fr; }
+    .timeline-item:nth-child(odd) .tl-content,
+    .timeline-item:nth-child(even) .tl-content { grid-column: 2; text-align: left; padding-left: 1.5rem; padding-right: 0; }
+    .timeline-item .tl-dot { grid-column: 1; }
+    .timeline-item .tl-empty { display: none; }
+    #iect { padding: 4rem 1.5rem; }
+    .iect-photo-grid { grid-template-columns: 1fr; }
+    .iect-photo-cell img { aspect-ratio: 3/4; }
+    #hygrid-section { padding: 4rem 1.5rem; }
+    .hygrid-grid { grid-template-columns: 1fr; gap: 3rem; }
+    #youtube-section { padding: 4rem 1.5rem; }
+    .yt-grid { grid-template-columns: 1fr; }
+    #vision { padding: 4rem 1.5rem; }
+    footer { flex-direction: column; gap: 1rem; padding: 2rem 1.5rem; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-name">Harshal Sankhe</span>
+  <ul class="nav-links">
+    <li><a href="#journey">Journey</a></li>
+    <li><a href="#iect">IECT</a></li>
+    <li><a href="#hygrid-section">hygrid</a></li>
+    <li><a href="#vision">Vision</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <p class="hero-eyebrow fade-up d1">Mechanical Engineer &middot; Founder &middot; Renewable Energy</p>
+    <h1 class="hero-headline fade-up d2">Twenty years.<br><em>One relentless<br>question.</em></h1>
+    <p class="hero-sub fade-up d3">How do communities own their energy &mdash; and trust where it comes from?</p>
+    <p class="hero-story fade-up d4">Growing up in rural India, power blackouts were ordinary life. They weren&rsquo;t an inconvenience &mdash; they were a signal that the energy system had failed the people it was supposed to serve. <strong>That signal has never left me.</strong> From Palghar to London, from Cranfield to Innsbruck, from EU FP7 consortia to a &pound;5M seed round &mdash; every step has been the same question: can we build something better?</p>
+    <div class="hero-badges fade-up d4">
+      <span class="badge badge-seed">&pound;5M Seed Round &middot; 2026</span>
+      <span class="badge">hygrid Ltd &middot; Est. 2019</span>
+      <span class="badge">SOFC CHP &middot; hygridOS</span>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="assets/harshal_sankhe_hydrogen_conference_2022.jpg" alt="Harshal Sankhe, Founder hygrid Ltd, at hydrogen conference 2022">
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ORIGIN -->
+<section id="origin">
+  <div class="origin-image-wrap">
+    <img src="assets/harshal_sankhe_uday_phadke_iect_2023.jpg" alt="Harshal Sankhe with Prof. Uday Phadke at IECT 2023">
+    <div class="origin-image-caption">With Prof. Uday Phadke &middot; IECT Innsbruck &middot; August 2023</div>
+  </div>
+  <div class="origin-content">
+    <p class="section-label">Origin</p>
+    <div class="pink-line"></div>
+    <h2 class="section-title">An engineer from India<br>who moved to London<br>to <em>solve</em> something real.</h2>
+    <p class="body-text">I&rsquo;ve been an engineer my whole life. As a child growing up in rural Maharashtra, I was always taking things apart to understand how they worked &mdash; looking for a better way. Energy blackouts were part of ordinary life. Those experiences stayed with me. They became even more relevant as the world faced the climate crisis and threats to energy security.</p>
+    <p class="body-text">I moved to the UK to build expertise, not to find comfort. <strong>Twenty-hour working days.</strong> High-end building projects in Belgravia and Chelsea. Learning Building Services Mechanical and Electrical Engineering at the level where it matters &mdash; on site, under pressure, accountable. But my early experiences in India were always pushing me toward a different direction: solve real problems, not build houses for wealthy people.</p>
+    <p class="body-text">That tension &mdash; between technical mastery and urgent purpose &mdash; is what drove every decision that followed.</p>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- JOURNEY -->
+<section id="journey">
+  <div class="journey-header">
+    <p class="section-label" style="text-align:center;">The Arc</p>
+    <div class="pink-line" style="margin:0 auto 1rem;"></div>
+    <h2 class="section-title" style="text-align:center;">A 20-year build.<br><em>Not a shortcut.</em></h2>
+  </div>
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="tl-content">
+        <p class="tl-year">2005</p>
+        <h3 class="tl-title">Arrived in London</h3>
+        <p class="tl-body">20-hour working days. Seven years building expertise in <strong>Building Services Mechanical &amp; Electrical Engineering</strong> &mdash; commissioning and deploying complex building services across the UK. High-end projects in Belgravia and Chelsea. Learned the craft at the level where accountability is absolute.</p>
+      </div>
+      <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+      <div class="tl-empty"></div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-empty"></div>
+      <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+      <div class="tl-content">
+        <p class="tl-year">2012&ndash;2013</p>
+        <h3 class="tl-title">MSc Renewable Energy Engineering &mdash; Cranfield University</h3>
+        <p class="tl-body">Group project: offshore floating wind turbine &mdash; hydrodynamics and aerodynamics. Statoil&rsquo;s commercial deployment proved the concept a decade later. The <strong>H2Ocean FP7 framework</strong> &mdash; 37 universities and hundreds of commercial companies &mdash; introduced me to Convion and SOFC technology. The EU Hydrogen Economy supply chain began here. This work taught me TRL stages and the complex gap between R&amp;D and commercial business acumen.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-content">
+        <p class="tl-year">2014&ndash;2020</p>
+        <h3 class="tl-title">Conference Circuit, Imperial College &amp; Supply Chain Build</h3>
+        <p class="tl-body">Consulting in hydrogen and building services. Associated commercially with <strong>Imperial College London&rsquo;s commercial arm</strong> to scope whether a commercial SOFC product was viable. 37 universities. Every hydrogen and fuel cell conference in Europe. Crucial years for supply chain confidence, understanding COGS and the business landscape. <strong>The coronavirus pandemic took everything. Started again from zero.</strong></p>
+      </div>
+      <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+      <div class="tl-empty"></div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-empty"></div>
+      <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+      <div class="tl-content">
+        <p class="tl-year">2019</p>
+        <h3 class="tl-title">hygrid Ltd &mdash; Incorporated</h3>
+        <p class="tl-body">Company No. 12195705, England &amp; Wales. Team built. First structures in place. Trademark registered. Further value chain integration began. <strong>Valuable lessons on what makes a technical team cohere &mdash; and what makes it fracture.</strong></p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-content">
+        <p class="tl-year">2022</p>
+        <h3 class="tl-title">IECT &mdash; Hermann Hauser Entrepreneurship School</h3>
+        <p class="tl-body">After InnovationX and several accelerator programmes, the best entrepreneurship school I joined was <strong>IECT, Institute for Entrepreneurship Cambridge-Tirol</strong>, led by Hermann Hauser. 10 days. 4 hours daily with Uday Phadke. Faculty from Cambridge, Imperial, Trinity Trust. <strong>The moment an engineer became a founder who understood market architecture, not just technology.</strong></p>
+      </div>
+      <div class="tl-dot"><div class="tl-dot-inner active"></div></div>
+      <div class="tl-empty"></div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-empty"></div>
+      <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+      <div class="tl-content">
+        <p class="tl-year">2024&ndash;2025</p>
+        <h3 class="tl-title">SPRK, hygridOS, Infrastructure &mdash; AI Takes Centre Stage</h3>
+        <p class="tl-body">Obsessed with Tesla since 2009 (Top Gear, Series 12). Networked four years to find <strong>Jay Vijayan</strong>, Tesla&rsquo;s CIO 2010&ndash;2015, finally in Munich. His direction: Unified Namespace. Found Walker Reynolds and leaders in Kerry, Ireland &mdash; the most innovative digital 4.0 intelligent controls thinking. Learning from Andrej Karpathy: authenticity at scale. Result: a <strong>generative AI-based energy optimisation</strong> that could scale renewable energy adoption through a 6-step process. The Eureka moment.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-content">
+        <p class="tl-year">2026</p>
+        <h3 class="tl-title">&pound;5M Seed Round &mdash; Commercial Deployment</h3>
+        <p class="tl-body">Investment-ready. First commercial SOFC CHP deployments planned. hygridOS live. A great team executing on world-cutting-edge AI-based workflows across every domain of hygrid. <strong>The 14-year arc from Cranfield to commercial scale.</strong> A new era of virtual power plants begins. Real CO&sup2; abatement &mdash; not statistics manufactured from assumptions. The world can do better. We are building the proof.</p>
+      </div>
+      <div class="tl-dot"><div class="tl-dot-inner active"></div></div>
+      <div class="tl-empty"></div>
+    </div>
+
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- IECT -->
+<section id="iect">
+  <p class="section-label">The Turning Point</p>
+  <div class="pink-line"></div>
+  <h2 class="section-title">IECT &mdash; Hermann Hauser<br>Entrepreneurship School, <em>Innsbruck</em></h2>
+  <p class="body-text" style="max-width:680px;">Walking to Wattens at 06:00, the Austrian mountains ahead, farming smells in the air, fresh water flowing down from ice &mdash; the landscape stripped everything back. What remained was clarity about what needed to be built, and why.</p>
+
+  <div class="iect-photo-grid">
+    <div class="iect-photo-cell">
+      <img src="assets/harshal_sankhe_uday_phadke_iect_2023.jpg" alt="Harshal Sankhe with Prof. Uday Phadke at IECT 2023">
+      <div class="photo-label">With Prof. Uday Phadke &middot; IECT 2023<br>4 hours daily on market architecture</div>
+    </div>
+    <div class="iect-photo-cell">
+      <img src="assets/iect_hermann_hauser_roadmap_banner.jpg" alt="IECT Hermann Hauser Roadmap Banner">
+      <div class="photo-label">IECT Hermann Hauser Roadmap<br>Cambridge-Tirol &middot; August 2023</div>
+    </div>
+    <div class="iect-photo-cell">
+      <img src="assets/harshal_sankhe_iect_innsbruck.jpg" alt="Harshal Sankhe at IECT with mentor at Innsbruck">
+      <div class="photo-label">IECT Innsbruck &middot; August 2023<br>Mentor session &middot; Austrian Alps</div>
+    </div>
+  </div>
+
+  <div class="iect-quote">
+    <p>&ldquo;The moment an engineer became a founder who understood market architecture &mdash; not just technology.&rdquo;</p>
+    <cite>Harshal Sankhe &middot; IECT, Innsbruck &middot; 2022</cite>
+  </div>
+  <p class="body-text" style="max-width:700px;">IECT brought together Hermann Hauser, Uday Phadke and the Cambridge, Imperial, and Trinity Trust faculty network with engineers from across Europe and the US. mCRL/TRL framework. Triple chasm. Meso-economic vectors. The language for what hygrid needed to become was finally available. It changed everything.</p>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- HYGRID -->
+<section id="hygrid-section">
+  <div class="hygrid-grid">
+    <div>
+      <p class="section-label">The Company</p>
+      <div class="pink-line"></div>
+      <h2 class="section-title">hygrid Ltd &mdash;<br><em>Love Your Energy</em></h2>
+      <p class="body-text">hygrid is not an energy supplier. It is an energy sovereignty platform. We build <strong>SOFC combined heat and power systems</strong> with an integrated software layer &mdash; hygridOS &mdash; that gives communities full visibility, control, and trust over their energy. Real CO&sup2; abatement. Real data ownership. Real delivery dates.</p>
+      <p class="body-text">The Tesla vertical integration model &mdash; applied to distributed clean energy. Own the software. Procure the world&rsquo;s best SOFC stack (Elcogen). Build the system around it. Deliver the best community energy experience ever deployed.</p>
+      <div class="hygrid-vision-card">
+        <h4>Vision &middot; From the Brief</h4>
+        <p>&ldquo;Where you know where your energy comes from. And where your data stays yours. We don&rsquo;t just generate power. We generate trust. This is not a dream. This is engineering &mdash; with a delivery date.&rdquo;</p>
+      </div>
+    </div>
+    <div>
+      <table class="specs-table">
+        <tr><td>Technology</td><td>Solid Oxide Fuel Cell (SOFC) Combined Heat &amp; Power</td></tr>
+        <tr><td>System Output</td><td>50 kW &amp; 100 kW OEM units</td></tr>
+        <tr><td>Electrical Efficiency</td><td>60%+ (class-leading)</td></tr>
+        <tr><td>Platform</td><td>hygridOS &middot; Virtual Power Plant</td></tr>
+        <tr><td>Architecture</td><td>Unified Namespace (UNS) data spine</td></tr>
+        <tr><td>AI Layer</td><td>GenAI energy optimisation &middot; 6-step process</td></tr>
+        <tr><td>SOFC Stack</td><td>Elcogen (partnership)</td></tr>
+        <tr><td>Seed Round</td><td>&pound;5M &middot; Family Offices &amp; Angels &middot; 2026</td></tr>
+        <tr><td>Incorporated</td><td>2019 &middot; Co. No. 12195705 &middot; England &amp; Wales</td></tr>
+        <tr><td>Stage</td><td>mCRL/TRL 3 &rarr; Commercial Deployment</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- YOUTUBE -->
+<section id="youtube-section">
+  <p class="section-label">On Camera</p>
+  <div class="pink-line"></div>
+  <h2 class="section-title">The Founder,<br><em>unscripted.</em></h2>
+  <p class="body-text" style="max-width:580px;">No polish. No performed confidence. Two candid videos &mdash; a founder who has stood alone against the valley for 14 years, and is still standing.</p>
+  <div class="yt-grid">
+    <div class="yt-card">
+      <iframe class="yt-embed" src="https://www.youtube.com/embed/YEwU-80ciNg" title="Harshal Sankhe Candid Introduction" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <div class="yt-card-label">
+        <h4>Candid Introduction</h4>
+        <p>Harshal Sankhe &middot; hygrid Founder &middot; 2026</p>
+      </div>
+    </div>
+    <div class="yt-card">
+      <iframe class="yt-embed" src="https://www.youtube.com/embed/fKzjuC-cNgw" title="Mission Innsbruck IECT" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <div class="yt-card-label">
+        <h4>Mission &middot; Innsbruck &middot; IECT</h4>
+        <p>Walking to Wattens &middot; Austrian Alps &middot; 06:00</p>
+      </div>
+    </div>
+  </div>
+  <a class="yt-channel-link" href="https://youtube.com/@Renewablegydrogen" target="_blank" rel="noopener">&rarr; Full Channel &middot; @Renewablegydrogen</a>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- VISION -->
+<section id="vision">
+  <div class="vision-statement">
+    <p class="section-label">The Why</p>
+    <div class="pink-line" style="margin:0 auto 2rem;"></div>
+    <p class="vision-quote">&ldquo;I believe in a world powered by clean energy. Where communities thrive &mdash; <em>without harming the environment.</em>&rdquo;</p>
+    <p class="vision-sub">The hydrogen economy is not a future concept. It began in 2010, through EU FP7 consortia, 37 universities, and hundreds of companies working across offshore wind, ammonia shipping, and fuel cell technology. hygrid is the commercial output of 14 years inside that value chain &mdash; built by someone who has never left it.</p>
+    <p class="vision-tagline">hygrid Ltd &middot; Love Your Energy &middot; It Starts Here</p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">Harshal Sankhe &middot; hygrid Ltd &middot; Co. No. 12195705 &middot; England &amp; Wales</div>
+  <div class="footer-right">
+    <a href="mailto:harshal@hygrid.uk">harshal@hygrid.uk</a> &nbsp;&middot;&nbsp;
+    <a href="https://linkedin.com/in/harshalsankhe" target="_blank">LinkedIn</a> &nbsp;&middot;&nbsp;
+    <a href="https://hygrid.co.uk" target="_blank">hygrid.co.uk</a>
+  </div>
+</footer>
+
+</body>
+</html>
